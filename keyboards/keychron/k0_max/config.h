@@ -119,3 +119,7 @@
 #define FN_J_KEY UG_HUED
 
 #define MATRIX_IO_DELAY 10
+
+/* Expand dynamic macros past the VIA/Launcher default of 16.
+ * Requires the enlarged EEPROM logical_size in keyboard.json to hold the extra slots. */
+#define DYNAMIC_KEYMAP_MACRO_COUNT 32
